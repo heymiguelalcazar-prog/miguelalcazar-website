@@ -41,6 +41,8 @@ const page = {
       <div class="press">
         <p>
 
+          <span class="press-arrow press-arrow-start" aria-hidden="true">←</span>
+
 <a href="https://www.eldiario.es/cultura/libros/miguel-alcazar-escritor-ficcion-decide-salvar-vida-pedro-sanchez-ultima-novela_1_13688045.html" target="_blank" rel="noopener noreferrer">elDiario.es</a> por Guillermo Martínez
 <i>|</i>
 
@@ -190,6 +192,8 @@ const page = {
           <i>|</i>
 
           <a href="https://www.lavanguardia.com/cultura/culturas/20230924/9240442/antivirales.html" target="_blank" rel="noopener noreferrer">La Vanguardia</a> por Begoña Gómez Urzaiz
+
+          <span class="press-arrow press-arrow-end" aria-hidden="true">←</span>
         </p>
       </div>
 
@@ -235,6 +239,22 @@ main {
   line-height: 1.55;
   text-align: left;
   overflow-wrap: break-word;
+}
+
+.press-arrow {
+  display: inline-block;
+  color: #bdbdbd;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.press-arrow-start {
+  margin-right: 12px;
+}
+
+.press-arrow-end {
+  margin-left: 12px;
 }
 
 .press p {
